@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdallah Albaadani portfolio</title>
+<meta name="description" content="Portfolio of Abdallah Albaadani, game design student. Unity, AR and Blender work. Internship from April 2027.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/syne@5.0.19/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/figtree@5.0.20/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/figtree@5.0.20/600.css">
+<style>
+  :root{--deep:#0B0F15;--bg:#121820;--surface:#1B2430;--line:#2C3847;--text:#E6ECF2;--muted:#AAB7C4;--lamp:#E8A33D}
+  *{box-sizing:border-box;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:4rem}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Figtree,system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:clip}
+  h1,h2,h3{font-family:Syne,Figtree,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0}
+  a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--lamp)} a:hover{color:var(--lamp)}
+  a:focus-visible,video:focus-visible{outline:2px solid var(--lamp);outline-offset:4px}
+  img,video{display:block;width:100%;height:auto}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(1rem,4vw,3rem)}
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,15,21,.92);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:3.5rem}
+  nav .name{font-family:Syne;font-weight:800;border:0}
+  nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0;font-size:.95rem} nav ul a{border:0;color:var(--muted)}
+  .hero{position:relative;background:var(--deep)}
+  .hero-text{padding:clamp(1.5rem,4vw,2.5rem) 0 clamp(2rem,4vw,3rem)}
+  .hero h1{font-size:clamp(2.4rem,6vw,4.5rem)}
+  .role{margin:.6rem 0 0;font-size:clamp(1.05rem,1rem + .4vw,1.35rem)}
+  .cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+  .btn{border:1px solid var(--lamp);padding:.6rem 1.1rem;font-weight:600} .btn.solid{background:var(--lamp);color:var(--deep)}
+  .facts{border-bottom:1px solid var(--line);border-top:1px solid var(--line)}
+  .facts dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.2rem 2rem;margin:0;padding:1.8rem 0}
+  .facts dt{font-size:.8rem;color:var(--lamp);font-weight:600} .facts dd{margin:.2rem 0 0}
+  .index{padding:clamp(2.5rem,6vw,4rem) 0}
+  .index h2{font-size:clamp(1.6rem,1.2rem + 1.5vw,2.4rem)}
+  .cards{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:1.5rem}
+  .card{border:0;background:var(--surface);display:block}
+  .card .frame{aspect-ratio:16/9;background:var(--deep);display:flex;align-items:center}
+  .card .frame img{width:100%;height:100%;object-fit:contain}
+  .card div.t{padding:.8rem 1rem 1rem} .card h3{font-size:1.15rem} .card p{margin:.2rem 0 0;color:var(--muted);font-size:.9rem}
+  .card:hover h3{color:var(--lamp)}
+  .project{padding:clamp(3rem,6vw,5rem) 0;border-top:1px solid var(--line)}
+  .project h2{font-size:clamp(1.9rem,1.3rem + 2vw,3rem);margin-bottom:.5rem}
+  .meta{color:var(--lamp);font-weight:600;font-size:.95rem;margin:0 0 1rem}
+  .split{display:grid;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+  @media(min-width:960px){.split{grid-template-columns:minmax(0,30fr) minmax(0,70fr)}}
+  .lead{margin:0;max-width:44ch}
+  .stack{display:grid;gap:1.25rem}
+  .pair{display:grid;gap:1.25rem} @media(min-width:760px){.pair{grid-template-columns:1fr 1fr}}
+  figure{margin:0} figcaption{color:var(--muted);font-size:.95rem;margin-top:.5rem}
+  .contact{background:var(--surface);border-top:1px solid var(--line);padding:clamp(3rem,6vw,5rem) 0}
+  .contact h2{font-size:clamp(1.8rem,1.2rem + 2vw,2.8rem);margin-bottom:1rem}
+  .contact ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+  .credits{margin-top:2rem;color:var(--muted);font-size:.9rem;max-width:70ch}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap"><a class="name" href="#top">Abdallah Albaadani</a><ul><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero" id="top">
+  <img src="img/blue-hour.jpg" alt="Sports car beneath snow-covered pagodas at blue hour, street lamps lit along a mountain road.">
+  <div class="hero-text"><div class="wrap">
+    <h1>Abdallah Albaadani</h1>
+    <p class="role">Game design student building 3D environments and interactive games in Unity and Blender.</p>
+    <div class="cta"><a class="btn solid" href="#work">See the work</a><a class="btn" href="#contact">Contact</a></div>
+  </div></div>
+</header>
+
+<section class="facts" aria-label="Key facts"><div class="wrap"><dl>
+  <div><dt>Available</dt><dd>From early April 2027, at least 20 weeks, until 29 September 2027 at the latest</dd></div>
+  <div><dt>Work permit</dt><dd>No BA approval needed (§ 15 No. 2 BeschV)</dd></div>
+  <div><dt>Tools</dt><dd>Unity · C# · Blender · Figma · Photoshop</dd></div>
+  <div><dt>Location</dt><dd>Fulda, open to anywhere in Germany</dd></div>
+  <div><dt>Languages</dt><dd>Arabic · English · German (B1)</dd></div>
+</dl></div></section>
+
+<section class="index" id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <div class="cards">
+    <a class="card" href="#parkour"><div class="frame"><img src="img/parkour-hammers.jpg" alt=""></div><div class="t"><h3>Obstacle Escape</h3><p>Parkour game · Unity · 2026</p></div></a>
+    <a class="card" href="#terrain"><div class="frame"><img src="img/terrain-canyon.jpg" alt=""></div><div class="t"><h3>Terrain Level</h3><p>Terrain level · Unity · 2026</p></div></a>
+    <a class="card" href="#bluehour"><div class="frame"><img src="img/blue-hour-2.jpg" alt=""></div><div class="t"><h3>Blue Hour</h3><p>Environment · Blender · 2025</p></div></a>
+    <a class="card" href="#levels"><div class="frame"><img src="img/vault.jpg" alt=""></div><div class="t"><h3>Vault, Signal, Shrine</h3><p>Level studies · 2024–2025</p></div></a>
+    <a class="card" href="#temple"><div class="frame"><img src="img/temple-collapsed.jpg" alt=""></div><div class="t"><h3>Collapsing Temple</h3><p>Animation · Blender · 2024</p></div></a>
+    <a class="card" href="#museum"><div class="frame"><img src="img/ar-menu.jpg" alt=""></div><div class="t"><h3>Museum Inspector</h3><p>AR app · Unity 6 · 2025</p></div></a>
+    <a class="card" href="#buildit"><div class="frame"><img src="img/buildit-logos.jpg" alt=""></div><div class="t"><h3>Build It</h3><p>App and brand concept · Figma · 2024</p></div></a>
+    <a class="card" href="#magazine"><div class="frame"><img src="img/mag5.jpg" alt=""></div><div class="t"><h3>Sports Around the World</h3><p>Magazine layout · InDesign · 2024</p></div></a>
+  </div>
+</div></section>
+
+<section class="project" id="parkour"><div class="wrap split">
+  <div><h2>Obstacle Escape</h2><p class="meta">Unity · C# · Solo · 2026</p>
+  <p class="lead">A third-person parkour game. Run through a sci-fi facility and time your way past swinging hammers, a crushing press and a saw blade.</p></div>
+  <div class="stack">
+    <video src="img/parkour.mp4" poster="img/parkour-hammers.jpg" controls muted loop playsinline preload="metadata"></video>
+    <figure><img src="img/parkour-menu.jpg" alt="Start menu over an AI-generated isometric picture of a sci-fi level."><figcaption>Start menu. The background picture is AI-generated.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="project" id="terrain"><div class="wrap split">
+  <div><h2>Terrain Level</h2><p class="meta">Unity · Terrain · Solo · 2026</p>
+  <p class="lead">A walkable landscape that leads from open forest through a narrow canyon to a cabin in the fields. The terrain and the trees are my own work; the rocks and the cabin are from asset packs.</p></div>
+  <div class="stack">
+    <video src="img/terrain.mp4" poster="img/terrain-canyon.jpg" controls muted loop playsinline preload="metadata"></video>
+    <img src="img/terrain-cabin.jpg" alt="Character walking towards a wooden cabin at the edge of a forest.">
+  </div>
+</div></section>
+
+<section class="project" id="bluehour"><div class="wrap">
+  <h2>Blue Hour</h2><p class="meta">Blender · Cycles · 2025</p>
+  <p class="lead" style="margin-bottom:1.5rem">An environment built around the minutes after sunset. The street lamps are the only warm light.</p>
+  <div class="pair">
+    <img src="img/blue-hour-2.jpg" alt="Two pagodas against a cold sky with snowy mountains.">
+    <img src="img/blue-hour-wide.jpg" alt="Establishing shot of pagodas, road and mountains.">
+  </div>
+</div></section>
+
+<section class="project" id="levels"><div class="wrap">
+  <h2>Vault, Signal, Shrine</h2><p class="meta">Blender · 2024–2025</p>
+  <p class="lead" style="margin-bottom:1.5rem">Small scenes built to be read at a glance: light shows where to go.</p>
+  <figure><img src="img/vault.jpg" alt="Isometric dungeon room lit by glowing green floor runes."><figcaption>Vault · 2025</figcaption></figure>
+  <div class="pair" style="margin-top:1.25rem">
+    <figure><img src="img/signal.jpg" alt="Low-poly floating island with lighthouses under a starfield."><figcaption>Signal · 2024</figcaption></figure>
+    <figure><img src="img/shrine.jpg" alt="Low-poly shrine courtyard with a lantern path and setting sun."><figcaption>Shrine · 2025</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="project" id="temple"><div class="wrap split">
+  <div><h2>Collapsing Temple</h2><p class="meta">Blender · Animation · 2024</p>
+  <p class="lead">A temple on a floating block of land, modelled and animated as it falls apart.</p></div>
+  <div class="stack">
+    <video src="img/temple.mp4" poster="img/temple-standing.jpg" controls muted loop playsinline preload="metadata" style="max-height:560px;width:auto;max-width:100%;margin:0 auto"></video>
+    <div class="pair">
+      <img src="img/temple-standing.jpg" alt="White stone temple standing on a grassy floating block under a pale sky.">
+      <img src="img/temple-collapsed.jpg" alt="The same temple collapsed into scattered stone blocks.">
+    </div>
+  </div>
+</div></section>
+
+<section class="project" id="early"><div class="wrap">
+  <h2>Early Blender scenes</h2><p class="meta">Blender · 2024</p>
+  <div class="pair" style="margin-top:1.5rem">
+    <figure><img src="img/scene-room.jpg" alt="Simple low-poly room with a red sofa and a small table."><figcaption>Room</figcaption></figure>
+    <figure><img src="img/scene-street.jpg" alt="Low-poly street corner with two buildings and a crossing."><figcaption>Street</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="project" id="museum"><div class="wrap split">
+  <div><h2>Museum Inspector</h2><p class="meta">Unity 6 · AR Foundation · C# · Solo · 2025</p>
+  <p class="lead">A mobile AR app: point the phone at a printed target and a museum artefact appears on it, ready to rotate, scale and read about. I built the tracking, controls and interface.</p></div>
+  <img src="img/ar-menu.jpg" alt="Museum Inspector start menu over a dim museum hall.">
+</div></section>
+
+<section class="project" id="buildit"><div class="wrap">
+  <h2>Build It</h2><p class="meta">Figma · Branding · Solo · 2024</p>
+  <p class="lead" style="margin-bottom:1.5rem">An app and brand concept around building your own car: logo, app screens, posters and a promo video.</p>
+  <figure><img src="img/buildit-app.jpg" alt="Three app screens: red splash screen with the BI logo, a home screen with car parts, and a search grid of products." style="max-width:900px;margin:0 auto"><figcaption>App screens in Figma. Car photos in the app are by others.</figcaption></figure>
+  <figure style="margin-top:1.25rem"><img src="img/buildit-posters.jpg" alt="Three square social-media posters for Build It, each with a sports car and a short call to action."><figcaption>Posters. The cars are traced from photos by others.</figcaption></figure>
+  <figure style="margin-top:1.25rem"><img src="img/buildit-logos.jpg" alt="Two Build It logos: a hand-drawn B on red, and a serif BI monogram in dark red." style="max-width:900px;margin:0 auto"><figcaption>Logo designs</figcaption></figure>
+</div></section>
+
+<section class="project" id="magazine"><div class="wrap">
+  <h2>Sports Around the World</h2><p class="meta">InDesign · Magazine layout · 2024</p>
+  <p class="lead" style="margin-bottom:1.5rem">Layout for a sports magazine. The layout is mine; the text and photos are by others.</p>
+  <img src="img/mag5.jpg" alt="Magazine spread on cricket and baseball with large photos and text columns.">
+  <div class="pair" style="margin-top:1.25rem">
+    <img src="img/mag7.jpg" alt="Magazine spread on Formula 1.">
+    <img src="img/mag8.jpg" alt="Magazine spread on handball and volleyball.">
+  </div>
+</div></section>
+
+<footer class="contact" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <ul><li>Email: abdallahalbaadani@outlook.com</li><li>LinkedIn: <a href="https://linkedin.com/in/abdallahalbaadani">linkedin.com/in/abdallahalbaadani</a></li><li>CV on request by email</li></ul>
+  <p class="credits">Third-party assets: artefact models (Museum Inspector), robot character (Obstacle Escape), rocks and cabin (Terrain Level), block textures from Blender Fast Track and the sky (Collapsing Temple), the sky (Street), car photos (Build It app) and the photos the poster cars are traced from (Build It), text and photos (sports magazine, layout only). AI-generated: the start-menu background in Obstacle Escape. Everything else is my own work.</p>
+</div></footer>
+</body>
+</html>
